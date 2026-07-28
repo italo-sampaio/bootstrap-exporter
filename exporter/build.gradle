@@ -8,6 +8,7 @@ version = '0.0.1'
 mainClassName = 'co.rsk.core.db.bootstrap.FileExporter'
 
 repositories {
+  mavenLocal()
   mavenCentral()
   maven {
     url "https://deps.rsklabs.io"
